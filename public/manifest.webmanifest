@@ -1,0 +1,49 @@
+{
+  "id": "/",
+  "name": "Mex Tanim Esports Studio",
+  "short_name": "MTE Studio",
+  "description": "AI Esports Point Table, Champion & Booyah Banner, Thumbnail & Standings Poster Generator",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#11010C",
+  "theme_color": "#520380",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "categories": ["games", "utilities", "entertainment"],
+  "shortcuts": [
+    {
+      "name": "Open Studio",
+      "short_name": "Studio",
+      "url": "/dashboard",
+      "icons": [{ "src": "/assets/mte/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Match Center",
+      "short_name": "Matches",
+      "url": "/dashboard?tab=matches",
+      "icons": [{ "src": "/assets/mte/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ],
+  "icons": [
+    {
+      "src": "/assets/mte/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/mte/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/mte/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
